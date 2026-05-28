@@ -1,0 +1,41 @@
+{
+  "app_name": "GKJewels",
+  "app_version": "1.0.0",
+  "api": {
+    "base_url": "https://your-api-server.com/api",
+    "timeout_seconds": 30,
+    "headers": {
+      "Content-Type": "application/json",
+      "Accept": "application/json"
+    }
+  },
+  "auto_update": {
+    "enabled": true,
+    "version_check_url": "https://your-version-server.com/version.json",
+    "check_on_launch": true,
+    "check_interval_minutes": 60
+  },
+  "push_notification": {
+    "enabled": true,
+    "firebase_sender_id": "YOUR_FIREBASE_SENDER_ID",
+    "topics": ["general", "promotions"]
+  },
+  "deeplink": {
+    "scheme": "gkjewels",
+    "android_host": "app.gkjewels.com",
+    "ios_host": "app.gkjewels.com",
+    "routes": {
+      "product": "/product/:id",
+      "category": "/category/:slug",
+      "order": "/order/:id",
+      "home": "/"
+    }
+  },
+  "webview": {
+    "start_page": "index.html",
+    "enable_javascript": true,
+    "allow_file_access": true,
+    "cache_mode": "LOAD_DEFAULT",
+    "user_agent_suffix": "GKJewelsApp/1.0"
+  }
+}

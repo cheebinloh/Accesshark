@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Monochrome notification icon (white on transparent) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Crescent arc -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M 7,11.5 A 5,5 0 0,1 17,8.5" />
+
+    <!-- Terminus dot -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 7,11.5 m -1.3,0 a 1.3,1.3 0 1,0 2.6,0 a 1.3,1.3 0 1,0 -2.6,0" />
+
+    <!-- Beads -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 8,16.5 m -1.6,0 a 1.6,1.6 0 1,0 3.2,0 a 1.6,1.6 0 1,0 -3.2,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 12,17.5 m -1.2,0 a 1.2,1.2 0 1,0 2.4,0 a 1.2,1.2 0 1,0 -2.4,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 15.5,16.5 m -0.9,0 a 0.9,0.9 0 1,0 1.8,0 a 0.9,0.9 0 1,0 -1.8,0" />
+
+    <!-- Diamond -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 18,13 L 20,15 L 18,17 L 16,15 Z" />
+
+</vector>

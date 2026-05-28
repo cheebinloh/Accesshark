@@ -1,0 +1,34 @@
+[
+    {
+        "merged": "com.gkjewels.app-debug-31:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.gkjewels.app-main-33:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.gkjewels.app-debug-31:/drawable_ic_launcher_fg.xml.flat",
+        "source": "com.gkjewels.app-main-33:/drawable/ic_launcher_fg.xml"
+    },
+    {
+        "merged": "com.gkjewels.app-debug-31:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.gkjewels.app-main-33:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.gkjewels.app-debug-31:/drawable_ic_notification.xml.flat",
+        "source": "com.gkjewels.app-main-33:/drawable/ic_notification.xml"
+    },
+    {
+        "merged": "com.gkjewels.app-debug-31:/mipmap-anydpi_ic_launcher_round.xml.flat",
+        "source": "com.gkjewels.app-main-33:/mipmap-anydpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.gkjewels.app-debug-31:/mipmap-anydpi_ic_launcher.xml.flat",
+        "source": "com.gkjewels.app-main-33:/mipmap-anydpi/ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\JaysonLohCheeBin\\.gradle\\daemon\\8.11.1\\com.gkjewels.app-debug-31:\\xml_network_security_config.xml.flat",
+        "source": "C:\\Users\\JaysonLohCheeBin\\.gradle\\daemon\\8.11.1\\com.gkjewels.app-main-33:\\xml\\network_security_config.xml"
+    },
+    {
+        "merged": "com.gkjewels.app-debug-31:/drawable_ic_launcher_bg.xml.flat",
+        "source": "com.gkjewels.app-main-33:/drawable/ic_launcher_bg.xml"
+    }
+]

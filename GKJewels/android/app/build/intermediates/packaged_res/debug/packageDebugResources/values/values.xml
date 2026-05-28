@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="gold">#c9a96e</color>
+    <string name="app_name">GK Jewels</string>
+    <string name="channel_desc">Order updates, promotions, and alerts</string>
+    <string name="channel_name">GK Jewels Notifications</string>
+    <string name="gcm_defaultSenderId" translatable="false">105795098077</string>
+    <string name="google_api_key" translatable="false">AIzaSyBtdJiXIxQV8cQq_tPmooHTOiYrXd3i8-U</string>
+    <string name="google_app_id" translatable="false">1:105795098077:android:e175a4b4542133608fd234</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyBtdJiXIxQV8cQq_tPmooHTOiYrXd3i8-U</string>
+    <string name="google_storage_bucket" translatable="false">gkjewels-998d1.firebasestorage.app</string>
+    <string name="project_id" translatable="false">gkjewels-998d1</string>
+    <style name="AppTheme" parent="Theme.AppCompat.NoActionBar">
+        <item name="colorPrimary">@color/gold</item>
+        <item name="colorPrimaryDark">#0f0f0f</item>
+        <item name="colorAccent">@color/gold</item>
+        <item name="android:windowBackground">#0f0f0f</item>
+        <item name="android:statusBarColor">#0f0f0f</item>
+        <item name="android:navigationBarColor">#0f0f0f</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

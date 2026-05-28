@@ -1,0 +1,10 @@
+{
+  "html_version": "1.0.0",
+  "html_build": 1,
+  "html_zip_url": "https://your-version-server.com/releases/html_v1.0.0.zip",
+  "html_zip_checksum": "sha256:YOUR_SHA256_CHECKSUM_HERE",
+  "min_app_build": 1,
+  "release_notes": "Initial release",
+  "updated_at": "2026-05-25T00:00:00Z",
+  "force_update": false
+}
