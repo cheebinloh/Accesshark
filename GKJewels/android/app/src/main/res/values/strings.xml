@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="app_name">GK Jewels</string>
-    <string name="channel_name">GK Jewels Notifications</string>
-    <string name="channel_desc">Order updates, promotions, and alerts</string>
-    <color name="gold">#c9a96e</color>
-</resources>

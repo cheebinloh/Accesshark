@@ -1,8 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "PowerShell(Get-ChildItem \"C:\\\\xampp\\\\htdocs\\\\accesshark\\\\GKJewels\" -Recurse | Where-Object { !$_.PSIsContainer } | Select-Object -ExpandProperty FullName | ForEach-Object { $_.Replace\\(\"C:\\\\xampp\\\\htdocs\\\\accesshark\\\\GKJewels\\\\\",\"\"\\) })",
-      "PowerShell(New-Item *)"
-    ]
-  }
-}
